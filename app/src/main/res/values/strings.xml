@@ -42,4 +42,5 @@
     <!-- Google AdMob Test IDs (replace with your production AdMob IDs before release) -->
     <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
     <string name="admob_app_open_ad_unit_id" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+    <string name="admob_banner_ad_unit_id" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
 </resources>

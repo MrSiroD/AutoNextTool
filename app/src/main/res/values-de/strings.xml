@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Automatisches Wischen</string>
+    <string name="to_start_please_allow_2_permissions_below">Bitte erlaube zum Starten die folgenden 2 Berechtigungen:</string>
+    <string name="automatically_swipe_the_screen_every_15_seconds">Bildschirm automatisch alle 15 Sekunden wischen.</string>
+    <string name="_1_appear_on_top">1: Über anderen Apps einblenden.</string>
+    <string name="_2_accessibility_service">2: Bedienungshilfe.</string>
+    <string name="let_start">STARTEN!</string>
+    <string name="rate_me">BEWERTEN</string>
+    <string name="auto_next_tiktool">Automatisches Wischen</string>
+    <string name="swipe_direction">Wischrichtung:</string>
+    <string-array name="swipe_directions">
+        <item>Nach oben wischen</item>
+        <item>Nach unten wischen</item>
+        <item>Nach links wischen</item>
+        <item>Nach rechts wischen</item>
+    </string-array>
+    <string name="enable_double_click">Doppeltippen in der Mitte 2s nach dem Wischen</string>
+
+    <string name="automatically_swipe_the_screen_every_x_seconds">Bildschirm automatisch alle %d Sekunden wischen.</string>
+    <string name="grant_appear_on_top_title">Einblendung über Apps erlauben</string>
+    <string name="grant_appear_on_top_msg">Die App benötigt die Berechtigung zum Einblenden über anderen Apps, um das Menü auf dem Bildschirm anzuzeigen.</string>
+    <string name="open_settings">Einstellungen öffnen</string>
+    <string name="cancel">Abbrechen</string>
+
+    <string name="grant_accessibility_title">Bedienungshilfe erlauben</string>
+    <string name="grant_accessibility_msg">Die App benötigt die Bedienungshilfe-Berechtigung, um automatisch zu wischen. Tippe auf \'Einstellungen öffnen\' und aktiviere Automatisches Wischen.</string>
+    <string name="steps_samsung">✅ Samsung\nEinstellungen\nEingabehilfe\nInstallierte Apps\nApp auswählen → Einschalten</string>
+    <string name="steps_xiaomi">✅ Xiaomi / Redmi / POCO\nEinstellungen\nWeitere Einstellungen\nBedienungshilfen\nHeruntergeladene Apps\nApp auswählen → Einschalten</string>
+    <string name="steps_oppo">✅ OPPO / Realme\nEinstellungen\nZusätzliche Einstellungen\nBedienungshilfen\nHeruntergeladene Dienste\nApp auswählen → Einschalten</string>
+    <string name="steps_vivo">✅ Vivo\nEinstellungen\nBedienungshilfe\nDienste\nApp auswählen → Einschalten</string>
+    <string name="steps_huawei">✅ Huawei\nEinstellungen\nIntelligente Unterstützung\nBedienungshilfe\nApp auswählen → Einschalten</string>
+
+    <string name="auto_swipe_started">Automatisches Wischen gestartet</string>
+    <string name="direction_up">Oben</string>
+    <string name="direction_down">Unten</string>
+    <string name="direction_left">Links</string>
+    <string name="direction_right">Rechts</string>
+    <string name="direction_set">Richtung festgelegt: %s</string>
+    <string name="double_click_enabled">Doppeltippen aktiviert</string>
+    <string name="double_click_disabled">Doppeltippen deaktiviert</string>
+</resources>

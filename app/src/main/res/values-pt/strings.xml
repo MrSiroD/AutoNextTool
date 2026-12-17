@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deslizar Automático</string>
+    <string name="to_start_please_allow_2_permissions_below">Para começar, conceda as 2 permissões abaixo:</string>
+    <string name="automatically_swipe_the_screen_every_15_seconds">Deslizar a tela automaticamente a cada 15 segundos.</string>
+    <string name="_1_appear_on_top">1: Sobrepor a outros apps.</string>
+    <string name="_2_accessibility_service">2: Serviço de acessibilidade.</string>
+    <string name="let_start">COMEÇAR!</string>
+    <string name="rate_me">AVALIAR</string>
+    <string name="auto_next_tiktool">Deslizar Automático</string>
+    <string name="swipe_direction">Direção do deslize:</string>
+    <string-array name="swipe_directions">
+        <item>Deslizar para cima</item>
+        <item>Deslizar para baixo</item>
+        <item>Deslizar para a esquerda</item>
+        <item>Deslizar para a direita</item>
+    </string-array>
+    <string name="enable_double_click">Toque duplo no centro 2s após deslizar</string>
+
+    <string name="automatically_swipe_the_screen_every_x_seconds">Deslizar a tela automaticamente a cada %d segundos.</string>
+    <string name="grant_appear_on_top_title">Conceder permissão de sobreposição</string>
+    <string name="grant_appear_on_top_msg">O aplicativo precisa da permissão de sobreposição para exibir o menu na tela.</string>
+    <string name="open_settings">Abrir configurações</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="grant_accessibility_title">Conceder permissão de acessibilidade</string>
+    <string name="grant_accessibility_msg">O aplicativo precisa da permissão de acessibilidade para deslizar a tela automaticamente. Toque em \'Abrir configurações\' e ative Deslizar Automático.</string>
+    <string name="steps_samsung">✅ Samsung\nConfigurações\nAcessibilidade\nAplicativos instalados\nSelecionar app → Ativar</string>
+    <string name="steps_xiaomi">✅ Xiaomi / Redmi / POCO\nConfigurações\nConfigurações adicionais\nAcessibilidade\nApps transferidos\nSelecionar app → Ativar</string>
+    <string name="steps_oppo">✅ OPPO / Realme\nConfigurações\nConfigurações adicionais\nAcessibilidade\nServiços transferidos\nSelecionar app → Ativar</string>
+    <string name="steps_vivo">✅ Vivo\nConfigurações\nAcessibilidade\nServiços\nSelecionar app → Ativar</string>
+    <string name="steps_huawei">✅ Huawei\nConfigurações\nAssistência inteligente\nAcessibilidade\nSelecionar app → Ativar</string>
+
+    <string name="auto_swipe_started">Deslizamento automático iniciado</string>
+    <string name="direction_up">Para cima</string>
+    <string name="direction_down">Para baixo</string>
+    <string name="direction_left">Esquerda</string>
+    <string name="direction_right">Direita</string>
+    <string name="direction_set">Direção definida: %s</string>
+    <string name="double_click_enabled">Toque duplo ativado</string>
+    <string name="double_click_disabled">Toque duplo desativado</string>
+</resources>

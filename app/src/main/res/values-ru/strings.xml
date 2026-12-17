@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Автосвайп</string>
+    <string name="to_start_please_allow_2_permissions_below">Для начала предоставьте 2 разрешения ниже:</string>
+    <string name="automatically_swipe_the_screen_every_15_seconds">Автоматически пролистывать экран каждые 15 секунд.</string>
+    <string name="_1_appear_on_top">1: Поверх других приложений.</string>
+    <string name="_2_accessibility_service">2: Специальные возможности.</string>
+    <string name="let_start">НАЧАТЬ!</string>
+    <string name="rate_me">ОЦЕНИТЬ</string>
+    <string name="auto_next_tiktool">Автосвайп</string>
+    <string name="swipe_direction">Направление свайпа:</string>
+    <string-array name="swipe_directions">
+        <item>Свайп вверх</item>
+        <item>Свайп вниз</item>
+        <item>Свайп влево</item>
+        <item>Свайп вправо</item>
+    </string-array>
+    <string name="enable_double_click">Двойное нажатие по центру через 2 с после свайпа</string>
+
+    <string name="automatically_swipe_the_screen_every_x_seconds">Автоматически пролистывать экран каждые %d секунд.</string>
+    <string name="grant_appear_on_top_title">Разрешить показ поверх окон</string>
+    <string name="grant_appear_on_top_msg">Приложению нужно разрешение «Поверх других окон» для отображения меню на экране.</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="grant_accessibility_title">Включить спец. возможности</string>
+    <string name="grant_accessibility_msg">Приложению нужны Специальные возможности для автоматического свайпа. Нажмите «Открыть настройки» и включите Автосвайп.</string>
+    <string name="steps_samsung">✅ Samsung\nНастройки\nСпециальные возможности\nУстановленные приложения\nВыберите приложение → Вкл.</string>
+    <string name="steps_xiaomi">✅ Xiaomi / Redmi / POCO\nНастройки\nРасширенные настройки\nСпец. возможности\nСкачанные приложения\nВыберите приложение → Вкл.</string>
+    <string name="steps_oppo">✅ OPPO / Realme\nНастройки\nДополнительные настройки\nСпец. возможности\nЗагруженные службы\nВыберите приложение → Вкл.</string>
+    <string name="steps_vivo">✅ Vivo\nНастройки\nСпец. возможности\nСлужбы\nВыберите приложение → Вкл.</string>
+    <string name="steps_huawei">✅ Huawei\nНастройки\nУмная помощь\nСпец. возможности\nВыберите приложение → Вкл.</string>
+
+    <string name="auto_swipe_started">Автосвайп запущен</string>
+    <string name="direction_up">Вверх</string>
+    <string name="direction_down">Вниз</string>
+    <string name="direction_left">Влево</string>
+    <string name="direction_right">Вправо</string>
+    <string name="direction_set">Выбрано направление: %s</string>
+    <string name="double_click_enabled">Двойное нажатие включено</string>
+    <string name="double_click_disabled">Двойное нажатие отключено</string>
+</resources>

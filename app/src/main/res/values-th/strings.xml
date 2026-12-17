@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ปัดหน้าจออัตโนมัติ</string>
+    <string name="to_start_please_allow_2_permissions_below">เพื่อเริ่มต้น โปรดอนุญาตสิทธิ์ 2 รายการด้านล่าง:</string>
+    <string name="automatically_swipe_the_screen_every_15_seconds">ปัดหน้าจออัตโนมัติทุกๆ 15 วินาที</string>
+    <string name="_1_appear_on_top">1: แสดงทับแอปอื่น</string>
+    <string name="_2_accessibility_service">2: บริการการเข้าถึง (Accessibility)</string>
+    <string name="let_start">เริ่มเลย!</string>
+    <string name="rate_me">ให้คะแนน</string>
+    <string name="auto_next_tiktool">ปัดหน้าจออัตโนมัติ</string>
+    <string name="swipe_direction">ทิศทางการปัด:</string>
+    <string-array name="swipe_directions">
+        <item>ปัดขึ้น</item>
+        <item>ปัดลง</item>
+        <item>ปัดซ้าย</item>
+        <item>ปัดขวา</item>
+    </string-array>
+    <string name="enable_double_click">แตะสองครั้งกลางหน้าจอ 2 วินาทีหลังปัด</string>
+
+    <string name="automatically_swipe_the_screen_every_x_seconds">ปัดหน้าจออัตโนมัติทุกๆ %d วินาที</string>
+    <string name="grant_appear_on_top_title">อนุญาตการแสดงทับแอปอื่น</string>
+    <string name="grant_appear_on_top_msg">แอปต้องใช้สิทธิ์แสดงทับแอปอื่นเพื่อแสดงเมนูลอยบนหน้าจอ</string>
+    <string name="open_settings">เปิดการตั้งค่า</string>
+    <string name="cancel">ยกเลิก</string>
+
+    <string name="grant_accessibility_title">อนุญาตบริการการเข้าถึง</string>
+    <string name="grant_accessibility_msg">แอปต้องใช้สิทธิ์การเข้าถึงเพื่อปัดหน้าจออัตโนมัติ กรุณากด \'เปิดการตั้งค่า\' และเปิดใช้งาน ปัดหน้าจออัตโนมัติ</string>
+    <string name="steps_samsung">✅ Samsung\nการตั้งค่า\nการช่วยเหลือการเข้าถึง\nแอปที่ติดตั้ง\nเลือกแอป → เปิด</string>
+    <string name="steps_xiaomi">✅ Xiaomi / Redmi / POCO\nการตั้งค่า\nการตั้งค่าเพิ่มเติม\nการเข้าถึง\nแอปที่ดาวน์โหลด\nเลือกแอป → เปิด</string>
+    <string name="steps_oppo">✅ OPPO / Realme\nการตั้งค่า\nการตั้งค่าเพิ่มเติม\nการเข้าถึง\nบริการที่ดาวน์โหลด\nเลือกแอป → เปิด</string>
+    <string name="steps_vivo">✅ Vivo\nการตั้งค่า\nการเข้าถึง\nบริการ\nเลือกแอป → เปิด</string>
+    <string name="steps_huawei">✅ Huawei\nการตั้งค่า\nความช่วยเหลืออัจฉริยะ\nการเข้าถึง\nเลือกแอป → เปิด</string>
+
+    <string name="auto_swipe_started">เริ่มการปัดอัตโนมัติแล้ว</string>
+    <string name="direction_up">ขึ้น</string>
+    <string name="direction_down">ลง</string>
+    <string name="direction_left">ซ้าย</string>
+    <string name="direction_right">ขวา</string>
+    <string name="direction_set">ตั้งค่าทิศทาง: %s</string>
+    <string name="double_click_enabled">เปิดใช้งานการแตะสองครั้งแล้ว</string>
+    <string name="double_click_disabled">ปิดใช้งานการแตะสองครั้งแล้ว</string>
+</resources>

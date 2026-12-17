@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">التمرير التلقائي</string>
+    <string name="to_start_please_allow_2_permissions_below">للبدء، يرجى السماح بالإذنين التاليين:</string>
+    <string name="automatically_swipe_the_screen_every_15_seconds">تمرير الشاشة تلقائياً كل 15 ثانية.</string>
+    <string name="_1_appear_on_top">1: الظهور في الأعلى.</string>
+    <string name="_2_accessibility_service">2: خدمة إمكانية الوصول.</string>
+    <string name="let_start">ابدأ!</string>
+    <string name="rate_me">قيّمني</string>
+    <string name="auto_next_tiktool">التمرير التلقائي</string>
+    <string name="swipe_direction">اتجاه التمرير:</string>
+    <string-array name="swipe_directions">
+        <item>تمرير للأعلى</item>
+        <item>تمرير للأسفل</item>
+        <item>تمرير لليسار</item>
+        <item>تمرير لليمين</item>
+    </string-array>
+    <string name="enable_double_click">نقر مزدوج وسط الشاشة بعد ثانيتين من التمرير</string>
+
+    <string name="automatically_swipe_the_screen_every_x_seconds">تمرير الشاشة تلقائياً كل %d ثانية.</string>
+    <string name="grant_appear_on_top_title">منح إذن الظهور في الأعلى</string>
+    <string name="grant_appear_on_top_msg">يحتاج التطبيق إلى إذن الظهور في الأعلى لعرض القائمة فوق الشاشة.</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="grant_accessibility_title">منح إذن إمكانية الوصول</string>
+    <string name="grant_accessibility_msg">يحتاج التطبيق إلى إذن إمكانية الوصول لتمرير الشاشة تلقائياً. اضغط على \'فتح الإعدادات\' وفعّل التمرير التلقائي.</string>
+    <string name="steps_samsung">✅ Samsung\nالإعدادات\nإمكانية الوصول\nالتطبيقات المثبتة\nاختر التطبيق ← تشغيل</string>
+    <string name="steps_xiaomi">✅ Xiaomi / Redmi / POCO\nالإعدادات\nالإعدادات الإضافية\nإمكانية الوصول\nالتطبيقات التي تم تنزيلها\nاختر التطبيق ← تشغيل</string>
+    <string name="steps_oppo">✅ OPPO / Realme\nالإعدادات\nالإعدادات الإضافية\nإمكانية الوصول\nالخدمات التي تم تنزيلها\nاختر التطبيق ← تشغيل</string>
+    <string name="steps_vivo">✅ Vivo\nالإعدادات\nإمكانية الوصول\nالخدمات\nاختر التطبيق ← تشغيل</string>
+    <string name="steps_huawei">✅ Huawei\nالإعدادات\nالمساعدة الذكية\nإمكانية الوصول\nاختر التطبيق ← تشغيل</string>
+
+    <string name="auto_swipe_started">بدأ التمرير التلقائي</string>
+    <string name="direction_up">أعلى</string>
+    <string name="direction_down">أسفل</string>
+    <string name="direction_left">يسار</string>
+    <string name="direction_right">يمين</string>
+    <string name="direction_set">تم تحديد الاتجاه: %s</string>
+    <string name="double_click_enabled">تم تفعيل النقر المزدوج</string>
+    <string name="double_click_disabled">تم تعطيل النقر المزدوج</string>
+</resources>

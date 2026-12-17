@@ -60,6 +60,31 @@ class FloatingWidgetService : Service() {
         }
     }
 
+    private fun showMinimizedRedArrow() {
+        if (!::layoutExpanded.isInitialized) return
+        swipeAnim?.cancel()
+        stopSwiping()
+        layoutExpanded.visibility = View.GONE
+        layoutMinimized.visibility = View.VISIBLE
+        ivHandPointer.translationX = 0f
+        ivHandPointer.translationY = 0f
+        ivHandPointer.alpha = 1f
+        val sharedPref = getSharedPreferences("MyApp", Context.MODE_PRIVATE)
+        val direction = sharedPref.getInt("swipe_direction", 0)
+        ivHandPointer.rotation = getRotationForDirection(direction)
+        ivHandPointer.setImageResource(R.drawable.arrow_red)
+        ivHandPointer.clearColorFilter()
+    }
+
+    private fun getRotationForDirection(direction: Int): Float {
+        return when (direction) {
+            0 -> 0f
+            1 -> 180f
+            2 -> 270f
+            else -> 90f
+        }
+    }
+
     private fun startSwiping() {
         val interval = getValue() * 1000L
 
@@ -114,12 +139,16 @@ class FloatingWidgetService : Service() {
         
         screenOffReceiver = object : android.content.BroadcastReceiver() {
             override fun onReceive(context: Context?, intent: Intent?) {
-                if (intent?.action == Intent.ACTION_SCREEN_OFF) {
-                    stopSwipingAndResetUI()
+                val action = intent?.action
+                if (action == Intent.ACTION_SCREEN_OFF || action == Intent.ACTION_SCREEN_ON) {
+                    showMinimizedRedArrow()
                 }
             }
         }
-        val filter = android.content.IntentFilter(Intent.ACTION_SCREEN_OFF)
+        val filter = android.content.IntentFilter().apply {
+            addAction(Intent.ACTION_SCREEN_OFF)
+            addAction(Intent.ACTION_SCREEN_ON)
+        }
         registerReceiver(screenOffReceiver, filter)
         
         handler.post(permissionCheckRunnable)
@@ -288,19 +317,7 @@ class FloatingWidgetService : Service() {
         }
 
         btnMinimize.setOnClickListener {
-            layoutExpanded.visibility = View.GONE
-            layoutMinimized.visibility = View.VISIBLE
-            ivHandPointer.alpha = 1f
-            val sharedPref = getSharedPreferences("MyApp", Context.MODE_PRIVATE)
-            val direction = sharedPref.getInt("swipe_direction", 0)
-            when (direction) {
-                0 -> ivHandPointer.rotation = 0f
-                1 -> ivHandPointer.rotation = 180f
-                2 -> ivHandPointer.rotation = 270f
-                3 -> ivHandPointer.rotation = 90f
-            }
-            ivHandPointer.setImageResource(R.drawable.arrow_red)
-            ivHandPointer.clearColorFilter()
+            showMinimizedRedArrow()
         }
 
         ivHandPointer.setOnClickListener {

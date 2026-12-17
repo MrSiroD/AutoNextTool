@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Balayage Automatique</string>
+    <string name="to_start_please_allow_2_permissions_below">Pour commencer, veuillez autoriser les 2 permissions ci-dessous :</string>
+    <string name="automatically_swipe_the_screen_every_15_seconds">Faire défiler l\'écran automatiquement toutes les 15 secondes.</string>
+    <string name="_1_appear_on_top">1 : Superposition à d\'autres applis.</string>
+    <string name="_2_accessibility_service">2 : Service d\'accessibilité.</string>
+    <string name="let_start">COMMENCER !</string>
+    <string name="rate_me">NOTER</string>
+    <string name="auto_next_tiktool">Balayage Automatique</string>
+    <string name="swipe_direction">Sens du balayage :</string>
+    <string-array name="swipe_directions">
+        <item>Balayer vers le haut</item>
+        <item>Balayer vers le bas</item>
+        <item>Balayer vers la gauche</item>
+        <item>Balayer vers la droite</item>
+    </string-array>
+    <string name="enable_double_click">Double-clic au centre 2 s après le balayage</string>
+
+    <string name="automatically_swipe_the_screen_every_x_seconds">Faire défiler l\'écran automatiquement toutes les %d secondes.</string>
+    <string name="grant_appear_on_top_title">Autoriser la superposition</string>
+    <string name="grant_appear_on_top_msg">L\'application a besoin de la permission de superposition pour afficher le menu à l\'écran.</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+    <string name="cancel">Annuler</string>
+
+    <string name="grant_accessibility_title">Autoriser l\'accessibilité</string>
+    <string name="grant_accessibility_msg">L\'application a besoin de la permission d\'accessibilité pour balayer l\'écran automatiquement. Appuyez sur \'Ouvrir les paramètres\' et activez Balayage Automatique.</string>
+    <string name="steps_samsung">✅ Samsung\nParamètres\nAccessibilité\nApplications installées\nSélectionner l\'appli → Activer</string>
+    <string name="steps_xiaomi">✅ Xiaomi / Redmi / POCO\nParamètres\nParamètres supplémentaires\nAccessibilité\nApplications téléchargées\nSélectionner l\'appli → Activer</string>
+    <string name="steps_oppo">✅ OPPO / Realme\nParamètres\nParamètres supplémentaires\nAccessibilité\nServices téléchargés\nSélectionner l\'appli → Activer</string>
+    <string name="steps_vivo">✅ Vivo\nParamètres\nAccessibilité\nServices\nSélectionner l\'appli → Activer</string>
+    <string name="steps_huawei">✅ Huawei\nParamètres\nAssistance intelligente\nAccessibilité\nSélectionner l\'appli → Activer</string>
+
+    <string name="auto_swipe_started">Balayage automatique démarré</string>
+    <string name="direction_up">Haut</string>
+    <string name="direction_down">Bas</string>
+    <string name="direction_left">Gauche</string>
+    <string name="direction_right">Droite</string>
+    <string name="direction_set">Direction définie : %s</string>
+    <string name="double_click_enabled">Double-clic activé</string>
+    <string name="double_click_disabled">Double-clic désactivé</string>
+</resources>

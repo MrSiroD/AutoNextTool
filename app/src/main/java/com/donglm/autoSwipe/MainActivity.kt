@@ -12,19 +12,28 @@ import android.util.Log
 import android.view.View
 import android.widget.AdapterView
 import android.widget.CheckBox
+import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.SeekBar
 import android.widget.Spinner
 import android.widget.TextView
 import androidx.activity.ComponentActivity
 import androidx.appcompat.widget.AppCompatButton
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import com.donglm.autoSwipe.R
+import com.google.android.gms.ads.AdListener
+import com.google.android.gms.ads.AdRequest
+import com.google.android.gms.ads.AdSize
+import com.google.android.gms.ads.AdView
+import com.google.android.gms.ads.LoadAdError
 
 
 class MainActivity : ComponentActivity() {
     private val TAG = "donglm"
     private lateinit var txttvPerm1: TextView
     private lateinit var txttvPerm2: TextView
+    private var adView: AdView? = null
 
     @SuppressLint("ResourceAsColor")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -179,15 +188,67 @@ class MainActivity : ComponentActivity() {
         }
 
         updateUI()
+        setupBannerAd()
     }
     override fun onResume() {
         super.onResume()
+        adView?.resume()
         check( )
         val sharedPref = getSharedPreferences("MyApp", MODE_PRIVATE)
         val spinnerDirection = findViewById<android.widget.Spinner>(R.id.spinnerDirection)
         val cbDoubleClick = findViewById<android.widget.CheckBox>(R.id.cbDoubleClick)
         spinnerDirection.setSelection(sharedPref.getInt("swipe_direction", 0))
         cbDoubleClick.isChecked = sharedPref.getBoolean("enable_double_click", false)
+    }
+
+    override fun onPause() {
+        adView?.pause()
+        super.onPause()
+    }
+
+    override fun onDestroy() {
+        adView?.destroy()
+        adView = null
+        super.onDestroy()
+    }
+
+    private fun setupBannerAd() {
+        val adViewContainer = findViewById<FrameLayout>(R.id.adViewContainer)
+        ViewCompat.setOnApplyWindowInsetsListener(adViewContainer) { view, insets ->
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            view.setPadding(0, 0, 0, systemBars.bottom)
+            insets
+        }
+
+        val banner = AdView(this).apply {
+            adUnitId = getString(R.string.admob_banner_ad_unit_id)
+            adListener = object : AdListener() {
+                override fun onAdLoaded() {
+                    adViewContainer.visibility = View.VISIBLE
+                }
+
+                override fun onAdFailedToLoad(adError: LoadAdError) {
+                    Log.d(TAG, "Banner failed to load: ${adError.message}")
+                    adViewContainer.visibility = View.GONE
+                }
+            }
+        }
+        adView = banner
+        adViewContainer.addView(banner)
+
+        adViewContainer.post {
+            if (isFinishing || isDestroyed) return@post
+            val displayMetrics = resources.displayMetrics
+            val adWidthPixels = if (adViewContainer.width > 0) {
+                adViewContainer.width.toFloat()
+            } else {
+                displayMetrics.widthPixels.toFloat()
+            }
+            val adWidth = (adWidthPixels / displayMetrics.density).toInt().coerceAtLeast(1)
+            val adSize = AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(this, adWidth)
+            banner.setAdSize(adSize)
+            banner.loadAd(AdRequest.Builder().build())
+        }
     }
     fun requestOverlayPermission() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
