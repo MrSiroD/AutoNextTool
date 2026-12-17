@@ -45,6 +45,18 @@ class MainActivity : ComponentActivity() {
         txttvPerm2 = findViewById<TextView>(R.id.tvPerm2)
         val bntstart = findViewById<AppCompatButton>(R.id.btnStart)
         check()
+
+        txttvPerm2.setOnClickListener {
+            android.app.AlertDialog.Builder(this@MainActivity)
+                .setTitle(getString(R.string.grant_accessibility_title))
+                .setMessage(getAccessibilityGuidance())
+                .setPositiveButton(getString(R.string.open_settings)) { _, _ ->
+                    openAccessibilitySettings()
+                }
+                .setNegativeButton(getString(R.string.cancel), null)
+                .show()
+        }
+
         findViewById<AppCompatButton>(R.id.btnStart).setOnClickListener {
             val hasOverlay = Build.VERSION.SDK_INT < Build.VERSION_CODES.M || Settings.canDrawOverlays(this)
             val hasAccessibility = isAccessibilityServiceEnabled(this, MyAccessibilityService::class.java)
@@ -63,7 +75,7 @@ class MainActivity : ComponentActivity() {
             } else if (!hasAccessibility) {
                 android.app.AlertDialog.Builder(this@MainActivity)
                     .setTitle(getString(R.string.grant_accessibility_title))
-                    .setMessage(getString(R.string.grant_accessibility_msg))
+                    .setMessage(getAccessibilityGuidance())
                     .setPositiveButton(getString(R.string.open_settings)) { _, _ ->
                         openAccessibilitySettings()
                     }
@@ -86,7 +98,7 @@ class MainActivity : ComponentActivity() {
             requestOverlayPermission()
         })
         imvSetting2.setOnClickListener({
-            if (!isAccessibilityServiceEnabled(this, MainActivity::class.java)) {
+            if (!isAccessibilityServiceEnabled(this, MyAccessibilityService::class.java)) {
                 openAccessibilitySettings()
             }
         })
@@ -228,6 +240,25 @@ class MainActivity : ComponentActivity() {
             txttvPerm2.setTextColor(Color.GREEN);
         }
     }
+
+    private fun getAccessibilityGuidance(): String {
+        val defaultMsg = getString(R.string.grant_accessibility_msg)
+        val manufacturer = Build.MANUFACTURER.lowercase()
+        val steps = when {
+            manufacturer.contains("samsung") -> getString(R.string.steps_samsung)
+            manufacturer.contains("xiaomi") || manufacturer.contains("redmi") || manufacturer.contains("poco") -> getString(R.string.steps_xiaomi)
+            manufacturer.contains("oppo") || manufacturer.contains("realme") -> getString(R.string.steps_oppo)
+            manufacturer.contains("vivo") -> getString(R.string.steps_vivo)
+            manufacturer.contains("huawei") -> getString(R.string.steps_huawei)
+            else -> ""
+        }
+        return if (steps.isNotEmpty()) {
+            "$defaultMsg\n\n$steps"
+        } else {
+            defaultMsg
+        }
+    }
+
     fun saveValue(value: Int) {
             val sharedPref = getSharedPreferences("MyApp", MODE_PRIVATE)
         val editor = sharedPref.edit()

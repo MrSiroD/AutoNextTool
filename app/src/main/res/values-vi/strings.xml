@@ -24,6 +24,11 @@
 
     <string name="grant_accessibility_title">Cấp quyền truy cập</string>
     <string name="grant_accessibility_msg">Ứng dụng cần Quyền truy cập để tự động vuốt màn hình. Vui lòng nhấn \'Mở cài đặt\' và bật Tự động vuốt.</string>
+    <string name="steps_samsung">✅ Samsung\nCài đặt\nHỗ trợ (Accessibility)\nỨng dụng đã cài đặt\nChọn app → Bật</string>
+    <string name="steps_xiaomi">✅ Xiaomi / Redmi / POCO\nCài đặt\nCài đặt bổ sung (Additional settings)\nTrợ năng (Accessibility)\nĐã tải xuống (Downloaded apps)\nChọn app → Bật</string>
+    <string name="steps_oppo">✅ OPPO / Realme\nCài đặt\nCài đặt bổ sung\nTrợ năng\nDịch vụ đã tải xuống\nChọn app → Bật</string>
+    <string name="steps_vivo">✅ Vivo\nCài đặt\nTrợ năng\nDịch vụ\nChọn app → Bật</string>
+    <string name="steps_huawei">✅ Huawei\nCài đặt\nHỗ trợ thông minh (Smart Assistance)\nTrợ năng\nChọn app → Bật</string>
 
     <string name="auto_swipe_started">Đã bắt đầu tự động vuốt</string>
     <string name="direction_up">Lên</string>
