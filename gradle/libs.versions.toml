@@ -11,7 +11,7 @@ composeBom = "2024.04.01"
 constraintlayout = "2.2.1"
 appcompat = "1.7.1"
 coreSplashscreen = "1.2.0"
-playServicesAds = "25.6.0"
+playServicesAds = "23.6.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
